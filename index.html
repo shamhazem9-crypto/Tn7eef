@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nova Mart</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100dvh;
+  padding: 6px 10px;
+  display: flex;
+  justify-content: center;
+  font-family: Tahoma, Arial, sans-serif;
+  color: white;
+  text-align: center;
+  background: radial-gradient(ellipse at 50% 65%, #696969, #424242 45%, #1c1c1c);
+}
+.card {
+  width: 100%;
+  max-width: 440px;
+  margin: 0 auto;
+  min-height: calc(100dvh - 12px);
+  padding: 12px 16px 8px;
+  display: flex;
+  flex-direction: column;
+  background: #10100f;
+  border: 1px solid rgba(212,175,55,.35);
+  border-radius: 30px;
+}
+.welcome {
+  font-size: 24px;
+  margin: 0 0 18px;
+  line-height: 1.6;
+}
+h1 {
+  color: #D4AF37;
+  font: bold clamp(28px,7vw,40px) Georgia,serif;
+  letter-spacing: 2px;
+  white-space: nowrap;
+  margin: 0 0 18px;
+}
+.logo-link { align-self: center; display: block; }
+.logo {
+  display: block;
+  width: 180px;
+  height: 180px;
+  max-width: 100%;
+  border-radius: 50%;
+  object-fit: contain;
+}
+.divider {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin: 25px 0;
+}
+.line {
+  flex: 1;
+  height: 1px;
+  background: #D4AF37;
+}
+.dot {
+  width: 12px;
+  height: 12px;
+  background: #D4AF37;
+  border-radius: 50%;
+  box-shadow: 0 0 14px #D4AF3770;
+}
+.callout { margin: 8px 0 12px; }
+.callout strong {
+  display: block;
+  font-size: clamp(36px,7vw,54px);
+}
+.callout span {
+  display: block;
+  margin-top: 12px;
+  color: #57D68D;
+  font-size: clamp(20px,4vw,28px);
+  font-weight: bold;
+}
+.wa-circle {
+  align-self: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 160px;
+  height: 160px;
+  margin: 0 auto 12px;
+  background: #25D366;
+  border-radius: 50%;
+  box-shadow: 0 0 28px rgba(37,211,102,.55);
+}
+.wa-circle img {
+  display: block;
+  width: 86px;
+  height: 86px;
+  object-fit: contain;
+  filter: invert(1);
+}
+.footer {
+  margin-top: auto;
+  padding-top: 16px;
+}
+.btn {
+  display: block;
+  background: #F0C34E;
+  color: #161616;
+  padding: 17px;
+  border-radius: 14px;
+  text-decoration: none;
+  font-weight: bold;
+}
+.btn-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  direction: ltr;
+}
+.btn-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #DDB44B;
+}
+.btn-icon img { width: 24px; height: 24px; }
+.btn-label { font-size: 30px; direction: rtl; font-weight: 700; }
+.btn-arrow { font-size: 26px; }
+.hint {
+  color: #999;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 8px 0 0;
+}
+.number {
+  color: #888;
+  font-size: 17px;
+  direction: ltr;
+  margin: 5px 0 0;
+}
+@media (max-width:600px) {
+  .card { padding: 8px 12px; }
+  .welcome { margin-bottom: 8px; }
+  h1 { font-size: 30px; margin: 4px 0 8px; }
+  .logo { width: 125px; height: 125px; }
+  .divider { margin: 10px 0 14px; }
+  .wa-circle { width: 125px; height: 125px; }
+  .wa-circle img { width: 76px; height: 76px; }
+  .btn { padding: 13px; }
+}
+</style>
+
+<!-- TikTok Pixel Code Start -->
+<script>
+!function(w,d,t){
+w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];
+ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"];
+ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};
+for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);
+ttq.instance=function(t){for(var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e};
+ttq.load=function(e,n){
+var r="https://analytics.tiktok.com/i18n/pixel/events.js",o=n&&n.partner;
+ttq._i=ttq._i||{};ttq._i[e]=[];ttq._i[e]._u=r;
+ttq._t=ttq._t||{};ttq._t[e]=+new Date;
+ttq._o=ttq._o||{};ttq._o[e]=n||{};
+n=d.createElement("script");n.type="text/javascript";n.async=!0;
+n.src=r+"?sdkid="+e+"&lib="+t;
+e=d.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e);
+};
+ttq.load('DCLRU7JC77U2RQ0NJ770');
+ttq.page();
+}(window,document,'ttq');
+</script>
+<!-- TikTok Pixel Code End -->
+
+</head>
+<body>
+<main class="card">
+
+  <p class="welcome">أهلاً بك في</p>
+  <h1>Nova Mart</h1>
+
+  <a class="logo-link" href="https://wa.me/972526944759?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%B4%D8%A7%D9%87%D8%AF%D8%AA%20%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D9%83%D9%85%20%D8%B9%D9%84%D9%89%20TikTok%20%D9%88%D8%A3%D9%88%D8%AF%20%D9%85%D8%B9%D8%B1%D9%81%D8%A9%20%D8%A7%D9%84%D9%85%D8%B2%D9%8A%D8%AF%21" onclick="if(window.ttq)ttq.track('Contact')">
+    <img class="logo" src="nova-mart-logo.webp" alt="Nova Mart" width="400" height="400" fetchpriority="high">
+  </a>
+
+  <div class="divider">
+    <span class="line"></span>
+    <span class="dot"></span>
+    <span class="line"></span>
+  </div>
+
+  <p class="callout">
+    <strong>انقر هنا</strong>
+    <span>وتواصل معنا عبر واتساب</span>
+  </p>
+
+  <a class="wa-circle" href="https://wa.me/972526944759?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%B4%D8%A7%D9%87%D8%AF%D8%AA%20%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D9%83%D9%85%20%D8%B9%D9%84%D9%89%20TikTok%20%D9%88%D8%A3%D9%88%D8%AF%20%D9%85%D8%B9%D8%B1%D9%81%D8%A9%20%D8%A7%D9%84%D9%85%D8%B2%D9%8A%D8%AF%21" onclick="if(window.ttq)ttq.track('Contact')" aria-label="تواصل عبر واتساب">
+    <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/whatsapp.svg" alt="WhatsApp">
+  </a>
+
+  <div class="footer">
+
+    <a class="btn" href="https://wa.me/972526944759?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%B4%D8%A7%D9%87%D8%AF%D8%AA%20%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D9%83%D9%85%20%D8%B9%D9%84%D9%89%20TikTok%20%D9%88%D8%A3%D9%88%D8%AF%20%D9%85%D8%B9%D8%B1%D9%81%D8%A9%20%D8%A7%D9%84%D9%85%D8%B2%D9%8A%D8%AF%21" id="whatsapp-btn">
+      <span class="btn-inner">
+        <span class="btn-icon">
+          <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/whatsapp.svg" alt="واتساب">
+        </span>
+        <strong class="btn-label">اضغط هنا للطلب</strong>
+        <span class="btn-arrow">&#8592;</span>
+      </span>
+    </a>
+
+    <p class="hint">اضغط على شعار المتجر أو شعار واتساب أو الزر لفتح المحادثة.</p>
+
+    <p class="number">+972526944759</p>
+
+  </div>
+</main>
+
+<script>
+document.getElementById('whatsapp-btn').addEventListener('click',function(){
+  if(window.ttq)ttq.track('Contact');
+});
+</script>
+
+</body>
+</html>
